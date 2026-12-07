@@ -1,8 +1,8 @@
 cask "marknote" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.1"
-  sha256 arm: "b438c444c3abd093d42113120fe4fa4277fbfc26b9531ba8ad9c6e3a789a2d5c", intel: "3e71f60a0febf24fd5b7d56ff587f726ada6cb7658483924dfeeee15000a9e5d"
+  version "0.10.0"
+  sha256 arm: "bc38908e5f0459ad76d7f5ca998bdde9b1411db053fee9613ffe97f0c224ce88", intel: "ca32050085d65d8eb59961af05901f5f5fd25422923852018d4cc7391914a8f4"
 
   url "https://github.com/Cacao-s/marknote-official/releases/download/v#{version}/MarkNote_#{version}_#{arch}.dmg"
   name "marknote"
